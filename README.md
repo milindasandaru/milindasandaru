@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="./assets/git_profile_banner.png" alt="Milinda Sandaruwan" />
+  <img src="./assets/git_profile_banner.png" alt="Milinda Senarath" />
 </div>
 
-<h3 align="center">Hello, I'm Milinda Sandaruwan</h3>
+<h3 align="center">Hello, I'm Milinda Senarath</h3>
 
 ---
 
@@ -144,7 +144,7 @@ I enjoy solving complex problems, contributing to open-source projects, and cont
 ---
 
 <div align="center">
-  <b>Milinda Sandaruwan </b>
+  <b>Milinda Senarath</b>
   <p style="margin:6px 0 2px 0;">Thank you for visiting my profile!<br>
   I'm open to work and collaboration opportunities.</p>
   <p style="margin:6px 0 0 0;">
